@@ -4,4 +4,4 @@ sidebar_position: 3
 
 # Release Notes
 
-Release notes will be added here.
+- [Debian 13 v1.0](v1.0.md)
