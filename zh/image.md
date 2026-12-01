@@ -14,11 +14,11 @@ sidebar_position: 2
 
 ### K1
 
-- [镜像下载](https://spacemit.com/community/resources-download/Images%20Collects/K1/Bianbu)
+- [镜像下载](https://spacemit.com/community/resources-download/Images%20Collects/K1/Debian)
 
 ### K3
 
-- [镜像下载](https://spacemit.com/community/resources-download/Images%20Collects/K3/Bianbu)
+- [镜像下载](https://spacemit.com/community/resources-download/Images%20Collects/K3/Debian)
 
 ## 刷机
 
